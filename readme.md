@@ -25,5 +25,5 @@ Tested for compatibility across:
 
 Hosted on Cloudinary:
 
-- **Header Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787529994/FinalPROD_stsnwl.png`
-- **Brand Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787461094/Trackora_dbxwfb.png`
+- **Header Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787534935/KoalaProdFinal_e9cbrc.png`
+- **Footer Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787532397/Logo_fomb8p.png`
