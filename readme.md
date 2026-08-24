@@ -6,16 +6,10 @@ Production-ready HTML email templates for corporate IT notifications.
 
 ![Email Template Demo](./assest/image.png)
 
-## Templates
-
-| # | Template | Description |
-|---|----------|-------------|
-| 1 | [TicketNoti.html](./TicketNoti.html) | IT Service Desk — Ticket Update Notification |
-| 2 | [SSOLoginAlert.html](./SSOLoginAlert.html) | Corporate SSO — New Sign-In Alert |
 
 ## Live Preview
 
-- [Task 1 — Ticket Notification](https://insaen.github.io/Email_Assess/TicketNoti.html)
+- [SSO Notification](https://insaen.github.io/Email_Assess/SSOLoginAlert.html)
 
 
 ## Email Compatibility
