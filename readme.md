@@ -4,7 +4,7 @@ Production-ready HTML email templates for corporate IT notifications.
 
 ## Preview
 
-![Email Template Demo](./assest/image.png)
+![Email Template Demo](./assets/image.png)
 
 
 ## Live Preview
