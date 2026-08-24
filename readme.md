@@ -1,4 +1,4 @@
-# Email Assess
+# SSO Login Alert Email
 
 Production-ready HTML email templates for corporate IT notifications.
 
