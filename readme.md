@@ -9,7 +9,7 @@ Production-ready HTML email templates for corporate IT notifications.
 
 ## Live Preview
 
-- [SSO Notification](https://insaen.github.io/Email_Assess/SSOLoginAlert.html)
+- [SSO Notification](https://insaen.github.io/SSO_Assess/SSOLoginAlert.html)
 
 
 ## Email Compatibility
